@@ -283,8 +283,8 @@ footer { color: var(--muted); font-size: 0.8rem; text-align: center; }
   <main>
     <section class="card glance" aria-label="At a glance">
       <dl class="stats">
-        <div class="stat"><dt>Peer-reviewed papers <small id="st-rev">+2 in review</small></dt><dd id="st-pub">9</dd></div>
-        <div class="stat"><dt>First-author papers</dt><dd id="st-first">6</dd></div>
+        <div class="stat"><dt>Peer-reviewed papers <small id="st-rev">+2 in review</small></dt><dd id="st-pub">10</dd></div>
+        <div class="stat"><dt>First-author papers</dt><dd id="st-first">7</dd></div>
         <div class="stat"><dt>Patents</dt><dd>12</dd></div>
         <div class="stat"><dt>Awards</dt><dd>2</dd></div>
       </dl>
@@ -313,7 +313,8 @@ footer { color: var(--muted); font-size: 0.8rem; text-align: center; }
     <section class="card sec" id="news">
       <div class="sec-head"><h2><svg class="ico"><use href="#i-bell"/></svg>News</h2></div>
       <ul class="list">
-        <li class="item"><div class="item-main"><span class="item-title"><i>Session Folded Prompt Adaptation for W8 Backbone LLM Inference</i> accepted to Findings of EACL.</span></div><span class="date">2026-11-13</span></li>
+        <li class="item"><div class="item-main"><span class="item-title"><i>Recalibrate After Routing</i> submitted to DAC 2027.</span></div><span class="date">2026-11-18</span></li>
+        <li class="item"><div class="item-main"><span class="item-title"><i>Session Folded Prompt Adaptation for W8 Backbone LLM Inference</i> accepted to Findings of EACL (acceptance rate 24.6%).</span></div><span class="date">2026-11-13</span></li>
         <li class="item"><div class="item-main"><span class="item-title"><i>Quantization-Induced Decision Risk</i> accepted at IEEE BigData 2026 (acceptance rate 19.4%).</span></div><span class="date">2026-10-21</span></li>
         <li class="item"><div class="item-main"><span class="item-title"><i>CSP-KD</i> presented at CCCI 2026.</span></div><span class="date">2026-10-17</span></li>
         <li class="item"><div class="item-main"><span class="item-title"><i>Genetic Fragmentation Gradient Descent</i> accepted to The Journal of Supercomputing.</span></div><span class="date">2026-10-03</span></li>
@@ -516,7 +517,7 @@ footer { color: var(--muted); font-size: 0.8rem; text-align: center; }
 <script>
 // kind: journal | conf; status: pub | acc | review
 const PUBS = [
-  { d: "2026-11-13", t: "Session Folded Prompt Adaptation for W8 Backbone LLM Inference", a: "Soeun Choi, Jaehyeong Sim", v: "Findings of EACL", kind: "conf", status: "acc", first: true },
+  { d: "2026-11-13", t: "Session Folded Prompt Adaptation for W8 Backbone LLM Inference", a: "Soeun Choi, Jaehyeong Sim", v: "Findings of EACL", kind: "conf", status: "acc", first: true, notes: ["Acceptance rate 24.6%"] },
   { d: "2026-10-21", t: "Quantization-Induced Decision Risk: Budgeting Supervision for a Quantized Selector", a: "Soeun Choi, Jieui Kang, Eunjoung Yoo, Yeonhee Kim, Jaehyeong Sim", v: "IEEE BigData 2026", kind: "conf", status: "pub", first: true, notes: ["KIISE excellent conference", "Acceptance rate 19.4%"] },
   { d: "2026-10-17", t: "CSP-KD: Clustering-Based Sentence Pruning for Multi-Teacher Knowledge Distillation", a: "Soeun Choi, Jaehyeong Sim", v: "CCCI 2026", kind: "conf", status: "pub", first: true },
   { d: "2026-10-23", t: "Genetic Fragmentation Gradient Descent: Failure-Constrained Scheduling for GPU-Sharing Clusters", url: "https://doi.org/10.1007/s11227-026-08928-1", a: "Soeun Choi, Jaehyeong Sim", v: "The Journal of Supercomputing", kind: "journal", status: "pub", first: true },
@@ -526,7 +527,8 @@ const PUBS = [
   { d: "2024-10-17", t: "OCW: Enhancing Few-Shot Learning with Optimized Class-Weighting Methods", url: "https://doi.org/10.1109/ccci61916.2024.10736452", a: "Jieui Kang, Subean Lee, Eunseo Kim, Soeun Choi, Jaehyeong Sim", v: "CCCI 2024", kind: "conf", status: "pub" },
   { d: "2024-08-20", t: "An Energy-Efficient Hardware Accelerator for On-Device Inference of YOLOX", url: "https://doi.org/10.1109/isocc62682.2024.10762515", a: "Kyungmi Kim, Soeun Choi, Eunkyeol Hong, Yoonseo Jang, Jaehyeong Sim", v: "ISOCC 2024", kind: "conf", status: "pub" },
   { d: "2024-05-13", t: "Q-LAtte: An Efficient and Versatile LSTM Model for Quantized Attention-Based Time Series Forecasting in Building Energy Applications", a: "Soeun Choi, Jieui Kang, Jihye Park, Jaehyeong Sim", v: "IEEE Access, vol. 12, pp. 69325–69341", kind: "journal", status: "pub", first: true, cofirst: true },
-  { d: "", t: "CARE-KV: Cost-Aware Residual Error Allocation for Low-Bit KV Cache Quantization", a: "Soeun Choi, Jaehyeong Sim", v: "NAACL", kind: "conf", status: "review", first: true },
+  { d: "", t: "CARE-KV: Cost-Aware Residual Error Allocation for Low-Bit KV Cache Quantization", a: "Soeun Choi, Jaehyeong Sim", v: "ACL Rolling Review (Oct 2026) → NAACL 2027", kind: "conf", status: "review", first: true },
+  { d: "", t: "Recalibrate After Routing: Quantizer–Datapath Co-Design for Mixed-Precision LLM Inference on INT8 Lanes", a: "Soeun Choi, Jaehyeong Sim", v: "DAC 2027", kind: "conf", status: "review", first: true },
 ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
